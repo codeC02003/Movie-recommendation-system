@@ -1,0 +1,5 @@
+.env
+api key
+__pycache__/
+*.pyc
+.DS_Store
